@@ -1,0 +1,100 @@
+[
+ {
+  "capability": "code",
+  "source": "TanStack Start landing page (routes /, components/site, styles.css)",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "schema",
+  "source": "none found",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "records",
+  "source": "none found",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "auth identities",
+  "source": "none; Sign In/Create Account buttons show a 'coming soon' notice",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "authorization",
+  "source": "none",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "uploaded file bytes",
+  "source": "18 image pointers referenced the source project and did not load here",
+  "outcome": "recreate",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "external providers",
+  "source": "Google Fonts stylesheet only",
+  "outcome": "preserve",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "public endpoints",
+  "source": "none",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "callbacks",
+  "source": "none",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "webhooks",
+  "source": "none",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "schedules",
+  "source": "none",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "secrets",
+  "source": "no environment variables used",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "cutover",
+  "source": "no domain or external callers in the archive",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "verification",
+  "source": "build, tests, home page render",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": null
+ }
+]
